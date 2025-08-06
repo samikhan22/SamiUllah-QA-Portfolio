@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sami Ullah Khan | QA Engineer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="logo">Sami Ullah Khan</h1>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="#about" class="nav-link">About</a></li>
+                        <li><a href="#projects" class="nav-link">Projects</a></li>
+                        <li><a href="#skills" class="nav-link">Skills</a></li>
+                        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="greeting">Hello, I'm</span>
+                    <span class="name">Sami Ullah Khan</span>
+                    <span class="title">QA Engineer</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Senior QA Engineer specializing in Manual & Automation Testing, API & Performance Testing
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-description">
+                        I'm a Senior QA Engineer with over 6 years of experience in quality assurance across diverse industries including FinTech, HealthTech, eCommerce, IoT, and TravelTech.
+                    </p>
+                    <p class="about-description">
+                        I specialize in building comprehensive test strategies, implementing automation pipelines, and validating complex integrations. My expertise spans from manual testing methodologies to advanced automation frameworks, ensuring robust quality assurance processes that deliver exceptional user experiences.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-rocket"></i>
+                            <span>6+ Years Experience</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-globe"></i>
+                            <span>Remote-First</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-chart-line"></i>
+                            <span>40% Bug Reduction</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card" data-project="breasy">
+                    <div class="project-image">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Breasy Inc</h3>
+                        <p class="project-description">Built QA department from scratch, implemented hybrid testing approach, reduced bugs by 40%</p>
+                        <div class="project-tags">
+                            <span class="tag">QA Department Setup</span>
+                            <span class="tag">Hybrid Testing</span>
+                            <span class="tag">Bug Reduction</span>
+                        </div>
+                        <button class="project-btn">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project="fintech">
+                    <div class="project-image">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">FinTech LMS Platform</h3>
+                        <p class="project-description">Achieved 99.8% defect-free releases through comprehensive testing strategies</p>
+                        <div class="project-tags">
+                            <span class="tag">FinTech</span>
+                            <span class="tag">LMS</span>
+                            <span class="tag">99.8% Quality</span>
+                        </div>
+                        <button class="project-btn">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project="iot">
+                    <div class="project-image">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">IoT Smart Utilities</h3>
+                        <p class="project-description">Comprehensive sensor testing and optimization for water/gas usage monitoring</p>
+                        <div class="project-tags">
+                            <span class="tag">IoT</span>
+                            <span class="tag">Sensor Testing</span>
+                            <span class="tag">Utilities</span>
+                        </div>
+                        <button class="project-btn">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project="teqo">
+                    <div class="project-image">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Teqo Cloud</h3>
+                        <p class="project-description">Health and IoT testing implementation using Playwright automation framework</p>
+                        <div class="project-tags">
+                            <span class="tag">HealthTech</span>
+                            <span class="tag">Playwright</span>
+                            <span class="tag">Cloud</span>
+                        </div>
+                        <button class="project-btn">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project="traveltech">
+                    <div class="project-image">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">TravelTech App</h3>
+                        <p class="project-description">Reduced post-launch bugs by 40% through comprehensive testing approach</p>
+                        <div class="project-tags">
+                            <span class="tag">TravelTech</span>
+                            <span class="tag">Mobile App</span>
+                            <span class="tag">Bug Reduction</span>
+                        </div>
+                        <button class="project-btn">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <h2 class="section-title">Skills & Tools</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="skill-category-title">
+                        <i class="fas fa-search"></i>
+                        Manual Testing
+                    </h3>
+                    <div class="skill-items">
+                        <span class="skill-item">Functional Testing</span>
+                        <span class="skill-item">Regression Testing</span>
+                        <span class="skill-item">UAT</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="skill-category-title">
+                        <i class="fas fa-robot"></i>
+                        Automation
+                    </h3>
+                    <div class="skill-items">
+                        <span class="skill-item">Selenium (Java)</span>
+                        <span class="skill-item">Cypress (JS)</span>
+                        <span class="skill-item">Playwright</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="skill-category-title">
+                        <i class="fas fa-server"></i>
+                        API & Performance
+                    </h3>
+                    <div class="skill-items">
+                        <span class="skill-item">Postman</span>
+                        <span class="skill-item">JMeter</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="skill-category-title">
+                        <i class="fas fa-code-branch"></i>
+                        CI/CD
+                    </h3>
+                    <div class="skill-items">
+                        <span class="skill-item">GitHub Actions</span>
+                        <span class="skill-item">Jenkins</span>
+                        <span class="skill-item">Azure</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="skill-category-title">
+                        <i class="fas fa-tasks"></i>
+                        Test Management
+                    </h3>
+                    <div class="skill-items">
+                        <span class="skill-item">Jira</span>
+                        <span class="skill-item">TestRail</span>
+                        <span class="skill-item">Zephyr</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="skill-category-title">
+                        <i class="fas fa-users"></i>
+                        Methodologies
+                    </h3>
+                    <div class="skill-items">
+                        <span class="skill-item">Agile</span>
+                        <span class="skill-item">Scrum</span>
+                        <span class="skill-item">AI-powered Testing</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section certifications-section">
+        <div class="container">
+            <h2 class="section-title">Certifications</h2>
+            <div class="certifications-content">
+                <div class="certifications-grid">
+                    <div class="certification-card">
+                        <div class="certification-header">
+                            <i class="fas fa-code"></i>
+                            <h3>Selenium with Java – Hands-On</h3>
+                        </div>
+                        <div class="certification-body">
+                            <div class="certification-image">
+                                <img src="certificates/selenium-certificate.jpeg" alt="Selenium with Java Certificate" class="certificate-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                                <div class="certificate-placeholder" style="display: none;">
+                                    <i class="fas fa-certificate"></i>
+                                    <p>Certificate Image</p>
+                                    <small>Add selenium-certificate.jpeg to certificates folder</small>
+                                </div>
+                            </div>
+                            <p class="certification-description">
+                                Completed a 6-month hands-on course on Selenium WebDriver with Java. Gained expertise in automation testing, TestNG, Page Object Model (POM), Maven, and Jenkins. Built reusable test scripts, handled dynamic elements, and integrated automation with CI/CD pipelines. Prepared for QA Automation, SDET, and Test Analyst roles through real-world projects and best practices in test automation.
+                            </p>
+                            <div class="certification-details">
+                                <span class="certification-issuer">SQA Trainings</span>
+                                <span class="certification-date">2023</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="certification-card">
+                        <div class="certification-header">
+                            <i class="fas fa-server"></i>
+                            <h3>API Testing and Basic Overview of JMETER</h3>
+                        </div>
+                        <div class="certification-body">
+                            <div class="certification-image">
+                                <img src="certificates/api-jmeter-certificate.png" alt="API Testing and JMeter Certificate" class="certificate-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                                <div class="certificate-placeholder" style="display: none;">
+                                    <i class="fas fa-certificate"></i>
+                                    <p>Certificate Image</p>
+                                    <small>Add api-jmeter-certificate.png to certificates folder</small>
+                                </div>
+                            </div>
+                            <p class="certification-description">
+                                Completed API Testing and Basic Overview of JMeter. Gained practical knowledge of RESTful API testing, HTTP methods, status codes, and validating API responses. Explored the basics of Apache JMeter for performance and load testing, learning to simulate real-world scenarios and analyze response times to ensure system reliability.
+                            </p>
+                            <div class="certification-details">
+                                <span class="certification-issuer">10Pearls University</span>
+                                <span class="certification-date">2023</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="certification-card">
+                        <div class="certification-header">
+                            <i class="fas fa-graduation-cap"></i>
+                            <h3>Client Needs and Software Requirements</h3>
+                        </div>
+                        <div class="certification-body">
+                            <div class="certification-image">
+                                <img src="certificates/university-alberta-certificate.png" alt="University of Alberta Certificate" class="certificate-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                                <div class="certificate-placeholder" style="display: none;">
+                                    <i class="fas fa-certificate"></i>
+                                    <p>Certificate Image</p>
+                                    <small>Add university-alberta-certificate.png to certificates folder</small>
+                                </div>
+                            </div>
+                            <p class="certification-description">
+                                I completed the Client Needs and Software Requirements course at the University of Alberta. Gained hands-on experience in gathering, analysing, and documenting functional and non-functional requirements, stakeholder communication, and aligning client needs with technical solutions using agile and traditional SDLC approaches.
+                            </p>
+                            <div class="certification-details">
+                                <span class="certification-issuer">University of Alberta</span>
+                                <span class="certification-date">2023</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <a href="mailto:sami.wadasol@gmail.com">sami.wadasol@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin"></i>
+                        <div class="contact-details">
+                            <h3>LinkedIn</h3>
+                            <a href="https://linkedin.com/in/sami-ullah-khattak-/" target="_blank">sami-ullah-khattak-</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <div class="contact-details">
+                            <h3>GitHub</h3>
+                            <a href="https://github.com/samikhan22" target="_blank">samikhan22</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Sami Ullah Khan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div class="modal" id="projectModal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-body">
+                <h2 id="modalTitle"></h2>
+                <p id="modalDescription"></p>
+                <div id="modalDetails"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
