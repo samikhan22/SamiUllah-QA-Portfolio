@@ -1,6 +1,6 @@
 # Sami Ullah Khan - QA Engineer Portfolio
 
-A modern, responsive portfolio website showcasing QA engineering expertise, projects, and skills. Built with vanilla HTML, CSS, and JavaScript for optimal performance and easy customization.
+A modern,responsive portfolio website showcasing QA engineering expertise, projects, and skills. Built with vanilla HTML, CSS, and JavaScript for optimal performance and easy customization.
 
 ## 🚀 Features
 
